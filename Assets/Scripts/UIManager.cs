@@ -29,7 +29,10 @@ public class UIManager : MonoBehaviour
     } 
 
     public void CloseStartScreen() 
-    { 
+    {
+        winScreen.SetActive(false);
+        deathScreen.SetActive(false);
+        hTP.SetActive(false);
         startScreen.SetActive(false);
         OnActiveGame?.Invoke(true); // Call active game as true
         Cursor.lockState = CursorLockMode.Locked; 
